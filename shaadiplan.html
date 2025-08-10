@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Plans</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #3eb489, #4ecdc4);
+        color: #333;
+    }
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    h1 {
+        color: white;
+        font-size: 28px;
+        margin-bottom: 5px;
+    }
+    .subtitle {
+        color: white;
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+    .plans {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+    .plan {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        width: 230px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        position: relative;
+    }
+    .plan h3 {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 8px;
+        color: #555;
+    }
+    .tag {
+        position: absolute;
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: red;
+        color: white;
+        font-size: 12px;
+        padding: 4px 8px;
+        border-radius: 5px;
+    }
+    .best-value {
+        background: #e67e22;
+    }
+    .discount {
+        color: green;
+        font-weight: bold;
+        font-size: 14px;
+    }
+    .price {
+        font-size: 26px;
+        font-weight: bold;
+        margin: 5px 0;
+    }
+    .old-price {
+        text-decoration: line-through;
+        color: grey;
+        font-size: 14px;
+    }
+    .per-month {
+        font-size: 14px;
+        color: #666;
+    }
+    button {
+        background: #00bfa6;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 20px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: background 0.3s;
+    }
+    button:hover {
+        background: #00997d;
+    }
+    .features {
+        margin-top: 15px;
+        text-align: left;
+        font-size: 14px;
+    }
+    .features p {
+        margin: 8px 0;
+    }
+    .available {
+        color: green;
+    }
+    .unavailable {
+        color: grey;
+        text-decoration: line-through;
+    }
+    @media (max-width: 768px) {
+        .plans {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Upgrade now & Get upto 55% discount!</h1>
+    <p class="subtitle">Save upto 55%. Valid till 11th August
+       , 100rs peocessing fee for 3months plan and 200 for others
+    </p>
+
+    <div class="plans">
+        <div class="plan">
+            <h3>Gold 3 Months</h3>
+            <p class="discount">40% off <span class="old-price">₹4,540</span></p>
+            <p class="price">₹3,799</p>
+            <button>Continue</button>
+            <div class="features">
+                <p class="available">✔ Send unlimited Messages</p>
+                <p class="available">✔ View upto 75 Contact Numbers</p>
+                <p class="unavailable">Standout from other Profiles</p>
+                <p class="unavailable">Let Matches contact you directly</p>
+            </div>
+        </div>
+
+        <div class="plan">
+            <h3>Gold Plus 3 Months</h3>
+            <p class="discount">45% off <span class="old-price">₹5,560</span></p>
+            <p class="price">₹4,058</p>
+            <button>Continue</button>
+            <div class="features">
+                <p class="available">✔ Send unlimited Messages</p>
+                <p class="available">✔ View upto 150 Contact Numbers</p>
+                <p class="unavailable">Standout from other Profiles</p>
+                <p class="unavailable">Let Matches contact you directly</p>
+            </div>
+        </div>
+
+        <div class="plan">
+            <h3>Diamond 6 Months</h3>
+            <p class="discount">45% off <span class="old-price">₹6,520</span></p>
+            <p class="price">₹4,700</p>
+            <p class="per-month">₹597 per month</p>
+            <button>Continue</button>
+            <div class="features">
+                <p class="available">✔ Send unlimited Messages</p>
+                <p class="available">✔ View upto 150 Contact Numbers</p>
+                <p class="unavailable">Standout from other Profiles</p>
+                <p class="unavailable">Let Matches contact you directly</p>
+            </div>
+        </div>
+
+        <div class="plan">
+            <span class="tag">TOP SELLER</span>
+            <h3>Diamond Plus 6 Months</h3>
+            <p class="discount">50% off <span class="old-price">₹8,199</span></p>
+            <p class="price">₹5,099</p>
+            <button>Continue</button>
+            <div class="features">
+                <p class="available">✔ Send unlimited Messages</p>
+                <p class="available">✔ View upto 300 Contact Numbers</p>
+                <p class="available">✔ Standout from other Profiles</p>
+                <p class="unavailable">Let Matches contact you directly</p>
+            </div>
+        </div>
+
+        <div class="plan">
+            <span class="tag best-value">BEST VALUE</span>
+            <h3>Platinum Plus 12 Months</h3>
+            <p class="discount">55% off <span class="old-price">₹13,304</span></p>
+            <p class="price">₹6,989</p>
+            <button>Continue</button>
+            <div class="features">
+                <p class="available">✔ Send unlimited Messages</p>
+                <p class="available">✔ View upto 600 Contact Numbers</p>
+                <p class="available">✔ Standout from other Profiles</p>
+                <p class="available">✔ Let Matches contact you directly</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
